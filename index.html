@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Nesvan Jebrail High School</h1>
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" id="menu-icon">
+            <i class="bx bx-menu"></i>
+        </label>
+    <nav>
+        <ul class="navbar">
+            <li><a href="index.html" class="home-active">Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            
+        </ul>
+
+    </nav>
+    </header>
+    <table>
+        <tr>
+            <td>
+                <h3>Enrollment form</h3>
+                <div id="error" style="color: red;"></div>
+                <form action="" id="form">
+                    <input type="hidden" name="id" id="id">
+                    <label for="">Student Name</label>
+                    <input type="text" placeholder="Enter the student Name" class="form-control" name="name" id="name"><br>
+                    <label for="">Age</label>
+                    <input type="text" placeholder="Enter the Age" class="Form-control" name="age" id="age"><br>
+                    <label for="">Grade Level</label>
+                    <input type="text" placeholder="Enter the Grade Leve" class="form-control" name="stdClass" id="gradeLevel"><br>
+                    <div class="form-action-buttons">  
+                        <button type="submit">Enroll Student</button>
+                        <button class="btn btn-sm btn-primary" id="resetBtn" type="button" >Reset</button>
+                    </div>
+                </form>
+                <div id="welcomeMessage" class="message-box"></div>
+            </td>
+            <td>
+                <table class="image">
+                    <CENTER><img src="66.jfif" alt=""></CENTER>
+                </table>   
+            </td>
+        </tr>
+    </table>
+    <table class="list" id="stdlist" class="table table-striped">
+        <thead>
+            <tr>
+                <th>Student Name</th>
+                <th>Age</th>
+                <th>Grade Level</th>
+            </tr>
+        </thead>
+        <tbody id="studentTableBody"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+<body>
+
+    <header>
+        <h1>Contact Our School</h1>
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" id="menu-icon">
+            <i class="bx bx-menu"></i>
+        </label>
+    <nav>
+        <ul class="navbar">
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="courses.html" >Courses</a></li>
+            <li><a href="contact.html" class="home-active">Contact</a></li>
+            
+        </ul>
+
+    </nav>
+    </header>
+    <section class="contact-section">
+        <form action="" id="contactForm" class="contact-form">
+            <h2>Send Us a Message</h2>
+            <label for="contactName">Name</label>
+            <input type="text" id="contactName" placeholder="Your Name">
+
+            <label for="contactEmail">Email</label>
+            <input type="email" id="contactEmail" placeholder="Your Email">
+
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" placeholder="Write your message"></textarea>
+
+            <button type="submit">Send Message</button>
+            <div id="contactResponse" class="message-box"></div>
+    
+        </form>
+        
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <header>
+        <h1>Student Profile</h1>
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" id="menu-icon">
+            <i class="bx bx-menu"></i>
+        </label>
+        <nav>
+            <ul class="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html" class="home-active">Profile</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <div class="profile-card">
+        <img src="22.jfif" alt="Student Photo" class="profile-image">
+        <div id="studentInfo"></div>
+    </div>
+    <hr>
+    <div class="contact-panel">
+        <h2>Contact Information</h2>
+        <div id="contactInfo"></div>
+    </div>
+
+    <button id="showEmail">Show Email</button>
+    <button id="showPhone">Show Phone</button>
+    <button id="hideContact">Hide Contact</button>
+
+    <hr>
+    <div class="status-panel">
+        <h2>Update Student Status</h2>
+        <input type="text" id="statusInput" placeholder="Enter new status" >
+        <button id="updateStatusBtn">Update Status</button>
+    </div>
+    
+    
+    <script src="script.js"></script>
+</body>
+</html>
